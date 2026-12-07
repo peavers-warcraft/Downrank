@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: Downrank
+## Notes: Copies your healing ranks, +healing and crit for the Downrank website, which shows which rank of each heal to cast. Type /downrank.
+## Author: Peavers
+## Version: 0.1.0
+## IconTexture: Interface\Icons\Spell_Holy_Heal02
+## X-Website: https://downrank.parses-web.workers.dev
+## X-Source-Code: https://github.com/peavers-warcraft/Downrank
+
+src\Spells.lua
+src\Export.lua
+src\Window.lua
